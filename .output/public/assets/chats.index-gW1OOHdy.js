@@ -1,0 +1,1 @@
+import{j as e}from"./index-CbTT8v3z.js";function s(){return e.jsx("div",{className:"tg-chat-bg flex h-full flex-col items-center justify-center px-6 text-center",children:e.jsx("div",{className:"rounded-full bg-card/80 px-5 py-2 text-sm text-muted-foreground shadow-sm",children:"Выберите чат, чтобы начать общение"})})}export{s as component};
